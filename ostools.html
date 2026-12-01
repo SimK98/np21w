@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8"/>
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<link rel="SHORTCUT ICON" href="./favicon.ico">
+	<meta name="viewport" content="user-scalable=yes,initial-scale=1">
+	<title>OS別ツール表 - PC-9800 Series Emulator Neko Project 21/W</title>
+	<link rel="stylesheet" type="text/css" href="./style.css?dummy=6">
+</head>
+<body>
+	<h1>OS別ツール表</h1>
+	<p>
+		Neko Project 21/W専用ツール類が増えてきましたので、各OS毎に用意されているものの一覧を書いておきます。
+		使い方は詳しく書いていません。各ツールの付属ドキュメントを確認してください。
+	</p>
+	<p>
+		ここで紹介しているものは全て「<a href="download.html">なんかくれ</a>」ページのドライバ類、ツール類、実機関連から拾えます。
+	</p>
+	<p>
+		★マークのものは個人的に有用と思われるものです
+	</p>
+	<h2>MS-DOS</h2>
+	<dl style="font-size:smaller;margin:0 0 0 1em;">
+		<dt style="margin:3px;">HOSTDRV.COM（新版）★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内からホストPCのディレクトリを仮想ドライブとして参照します。</dd>
+
+		<dt style="margin:3px;">PWOFF.COM</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内からNeko Project IIを終了します。</dd>
+
+		<dt style="margin:3px;">NP2IDLE.COM★</dt>
+		<dd style="margin:0 0 15px 1em;">MS-DOSのアイドル時にHLT命令を呼んでホストCPU負荷を低減します。</dd>
+
+		<dt style="margin:3px;">NP2CHK.COM</dt>
+		<dd style="margin:0 0 15px 1em;">Neko Project 21/W系／Neko Project II系／それ以外を判定します。</dd>
+
+		<dt style="margin:3px;">NPCNGCLK.EXE★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内からCPUクロックを動的に一時変更します。</dd>
+
+		<dt style="margin:3px;">NPCNGCFG.EXE★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内からハードウェア構成を一時変更します。</dd>
+
+		<dt style="margin:3px;">NPCCxx.COM/NPCCxx.SYS</dt>
+		<dd style="margin:0 0 15px 1em;">NPCNGCLKおよびNPCNGCFGの軽量版COMとSYS（CONFIG.SYS用）です。</dd>
+
+		<dt style="margin:3px;">NPCNGIRQ.COM</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内から指定デバイスのIRQを一時変更します。</dd>
+
+		<dt style="margin:3px;">NPMAPIRQ.COM</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレーションデバイスのIRQを一覧表示します。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W クリップボード共有ドライバ NPCLIP</dt>
+		<dd style="margin:0 0 15px 1em;">ねこープロジェクト21/WはWindowsまたはDOS上においてホストのクリップボードと相互アクセスする機能を提供します。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W シームレスマウスドライバ for MS-DOS</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のMS-DOSをシームレスにマウス操作できるようにする常駐プログラムです。未対応ソフトが多いので過度な期待はなさらぬように。</dd>
+	</dl>
+	
+	<h2>Windows 3.1</h2>
+	<dl style="font-size:smaller;margin:0 0 0 1em;">
+		<dt style="margin:3px;">HOSTDRV.COM（新版）★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内からホストPCのディレクトリを仮想ドライブとして参照します。</dd>
+
+		<dt style="margin:3px;">NP2IDLE.COM★</dt>
+		<dd style="margin:0 0 15px 1em;">MS-DOSのアイドル時にHLT命令を呼んでホストCPU負荷を低減します。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W クリップボード共有ドライバ NPCLIP★</dt>
+		<dd style="margin:0 0 15px 1em;">ねこープロジェクト21/WはWindowsまたはDOS上においてホストのクリップボードと相互アクセスする機能を提供します。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W シームレスマウスドライバ for Windows 3.1★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWindows 3.1をシームレスにマウス操作できるようにするドライバです。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W 専用ディスプレイドライバ npdisp16 for Windows 3.1 &amp; 9x★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWindows 3.1, 95, 98で使用出来るNeko Project 21/W専用ディスプレイドライバです。技術的に遊ぶための物ですので商用レベルの安定性を求めないでください。Win9xでDirectDrawやDirect3Dもある程度使えます。</dd>
+	</dl>
+	
+	<h2>Windows 9x</h2>
+	<dl style="font-size:smaller;margin:0 0 0 1em;">
+		<dt style="margin:3px;">HOSTDRV.COM（新版）</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内からホストPCのディレクトリを仮想ドライブとして参照します。</dd>
+
+		<dt style="margin:3px;">Neko Project II HLT IDLEドライバ for Windows 9x★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWin9xでアイドル時にHLT命令を呼ぶドライバです。ホストCPUへの負荷をかなり低減することができます。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W ホスト共有ドライブドライバ＆ユーティリティ for Windows 9x★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内の9x系OSからNeko Project IIの共有ドライブ（HOSTDRV）にアクセスするドライバです。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W クリップボード共有ドライバ NPCLIP★</dt>
+		<dd style="margin:0 0 15px 1em;">ねこープロジェクト21/WはWindowsまたはDOS上においてホストのクリップボードと相互アクセスする機能を提供します。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W シームレスマウスドライバ for Windows 9x★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWindows 9xをシームレスにマウス操作できるようにするドライバです。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W 専用SCSIドライバ for Windows</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWindows 9xおよびWindows NTで使用出来るNeko Project 21/W専用SCSIドライバです。非常に高速に読み書き出来ます。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W 専用ディスプレイドライバ npdisp16 for Windows 3.1 &amp; 9x★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWindows 3.1, 95, 98で使用出来るNeko Project 21/W専用ディスプレイドライバです。技術的に遊ぶための物ですので商用レベルの安定性を求めないでください。Win9xでDirectDrawやDirect3Dもある程度使えます。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W 専用ジョイスティックドライバ npjoy for Windows 98, 2000</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWindows 98, 2000で使用出来るNeko Project 21/W専用ジョイスティックドライバです。高負荷で不安定なゲームポートエミュレーションの代替として安定したジョイスティック操作を提供します。</dd>
+	</dl>
+	
+	<h2>Windows NT, 2000</h2>
+	<dl style="font-size:smaller;margin:0 0 0 1em;">
+		<dt style="margin:3px;">Neko Project 21/W システムポートドライバ＆ユーティリティ for Windows NT</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のNT系OSからNeko Project IIのシステムポートへアクセスするドライバとユーティリティです。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W ホスト共有ドライブドライバ＆ユーティリティ for Windows NT★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のNT系OSからNeko Project IIの共有ドライブ（HOSTDRV）にアクセスするドライバとユーティリティです。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W クリップボード共有ドライバ NPCLIP★</dt>
+		<dd style="margin:0 0 15px 1em;">ねこープロジェクト21/WはWindowsまたはDOS上においてホストのクリップボードと相互アクセスする機能を提供します。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W シームレスマウスドライバ for Windows NT★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWindows NT3.51, NT4.0, 2000をシームレスにマウス操作できるようにするドライバです。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W 専用SCSIドライバ for Windows★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWindows 9xおよびWindows NTで使用出来るNeko Project 21/W専用SCSIドライバです。非常に高速に読み書き出来ます。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W 専用ディスプレイドライバ npdisp for Windows 2000★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWindows 2000で使用出来るNeko Project 21/W専用ディスプレイドライバです。技術的に遊ぶための物ですので商用レベルの安定性を求めないでください。なんだか不安定なことは結構あります。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W 専用ディスプレイドライバ npdisp for Windows NT★</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWindows NT系で使用出来るNeko Project 21/W専用ディスプレイドライバです。技術的に遊ぶための物ですので商用レベルの安定性を求めないでください。なんだか不安定なことは結構あります。</dd>
+
+		<dt style="margin:3px;">Neko Project 21/W 専用ジョイスティックドライバ npjoy for Windows 98, 2000</dt>
+		<dd style="margin:0 0 15px 1em;">エミュレータ内のWindows 98, 2000で使用出来るNeko Project 21/W専用ジョイスティックドライバです。高負荷で不安定なゲームポートエミュレーションの代替として安定したジョイスティック操作を提供します。</dd>
+	
+		<dt style="margin:3px;">Sound Blaster 16 for PC-98 Windows2000用ドライバ (WDM) パッチ★</dt>
+		<dd style="margin:0 0 15px 1em;">Windows2000でSound Blaster 16 for PC-98を使うためのドライバをPC/AT互換機用ドライバから生成するパッチです。実機でも使えます。</dd>
+
+		<dt style="margin:3px;">MPU-PC98II Windows2000用ドライバ (WDM) パッチ</dt>
+		<dd style="margin:0 0 15px 1em;">Windows2000でMPU-PC98IIまたはその互換デバイスを使うためのドライバをPC/AT互換機用ドライバから生成するパッチです。実機でも使えます。</dd>
+
+		<dt style="margin:3px;">PC-98版 Windows NT系用 HLT命令パッチドライバ★</dt>
+		<dd style="margin:0 0 15px 1em;">PC-98版 Windows NT3.51, NT4.0, 2000でアイドル時にHLT命令が呼ばれないのを動的にパッチして呼ばれるようにするデバイスドライバです。</dd>
+
+		<dt style="margin:3px;">Sound Blaster 16 for PC-98 WindowsNT4.0用ドライバ★</dt>
+		<dd style="margin:0 0 15px 1em;">WindowsNT4.0でSound Blaster 16 for PC-98を使うためのドライバです。実機でも動くそうですが作者はまだテストしていません。</dd>
+	</dl>
+
+
+	<p>
+		<a href="./index.html">トップに戻る</a>
+	</p>
+</body>
+</html>
