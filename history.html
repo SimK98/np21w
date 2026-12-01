@@ -13,6 +13,20 @@
 	<h1>バージョン履歴</h1>
 	<div style="margin:4px; padding 4px; border: 3px groove gray">
 		<p><pre>
+【2026/12/01】
+Neko Project 21/W ver0.86 rev108β2を公開しました。
+・CPUエミュレーションの修正
+　・設定したCPUで実行できない命令が実行できてしまう問題を対策
+　・PF2ID, MPSADBW, EXTRQ命令の実装ミス修正
+　・AMD 3DNow!系命令の登録位置が間違っていたのを修正
+　・AMD MMX Extentionsフラグミス修正
+　・80386の実装ミス修正
+　・リセット時のCPUID設定ミス修正
+・Neko Processor IIにAMD IDモードとIntel IDモードを追加
+　・雑なCPU判定を行うプログラムへの対策です
+　・大抵はAMD IDにしておけば問題なく動いてくれるはずです
+・16bitカラー＋DirectDraw＋マルチスレッドモードの場合グラフィック画面がおかしくなる問題を修正
+
 【2026/11/26】
 Neko Project 21/W ver0.86 rev108β1を公開しました。
 ・走査線単位の描画を正確にするオプションを追加
