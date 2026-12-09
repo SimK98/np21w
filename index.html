@@ -83,6 +83,17 @@
 	<h2 style="clear:both;">NEWS</h2>
 	<div style="margin:4px; padding: 4px; border: 3px groove gray">
 		<p><pre>
+【2026/12/09】
+Neko Project 21/W ver0.86 rev108β4を公開しました。
+・シリアルポート周辺を作り直し
+　・データ欠落などが直ると思います
+・NPDISP動的色数変更時の色不整合修正
+・F8E8:0000～003Fの内容を常に初期化上書きする仕様に変更
+　・未知のフラグで挙動がおかしくなるのを防止します
+　・原則全部がnp21/wに適合する内容に変更されます
+　・ただし機種IDのみ外部BIOSの内容を維持します
+　・INIにKEEPF8E8=trueを書くと従来挙動に戻せます
+
 【2026/12/06】
 Neko Project 21/W ver0.86 rev108β3を公開しました。
 ・86音源のFIFOリセットの挙動を変更
